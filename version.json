@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/download/v1.0.0/LiveBoxDigitalHuman-Setup-v1.0.0.exe",
+  "sha256": "8b123e58a1662d3a3c65fabc549d8e382c83400bfc79197d9050febcce0ee444",
+  "releaseNotes": "LiveBox Digital Human Studio v1.0.0 (Bản Cài Đặt Chuẩn + LAN Server & Link Web /stage):\n- LAN Server (0.0.0.0:8765) + khóa X-API-Key + nút 🛡️ Mở Firewall 1-Click.\n- Link Web /stage (Fragmented MP4: NVENC H.264 25 FPS + AAC 48 kHz khớp môi 0ms) — dán 1 link vào Browser Source của TikTok LIVE Studio / OBS trên cùng máy hoặc Laptop LAN, không cần VB-Cable hay GPU ở máy con.\n- Tùy chọn tắt loa máy (-999) khi chỉ phát âm thanh qua Link /stage.\n- Trình cài đặt chuẩn Inno Setup 6 + OTA Auto-Updater ký số ECDSA P-256.",
+  "mandatory": false,
+  "payload": "{\"version\":\"1.0.0\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/download/v1.0.0/LiveBoxDigitalHuman-Setup-v1.0.0.exe\",\"sha256\":\"8b123e58a1662d3a3c65fabc549d8e382c83400bfc79197d9050febcce0ee444\",\"releaseNotes\":\"LiveBox Digital Human Studio v1.0.0 (Bản Cài Đặt Chuẩn + LAN Server & Link Web /stage):\\n- LAN Server (0.0.0.0:8765) + khóa X-API-Key + nút 🛡️ Mở Firewall 1-Click.\\n- Link Web /stage (Fragmented MP4: NVENC H.264 25 FPS + AAC 48 kHz khớp môi 0ms) — dán 1 link vào Browser Source của TikTok LIVE Studio / OBS trên cùng máy hoặc Laptop LAN, không cần VB-Cable hay GPU ở máy con.\\n- Tùy chọn tắt loa máy (-999) khi chỉ phát âm thanh qua Link /stage.\\n- Trình cài đặt chuẩn Inno Setup 6 + OTA Auto-Updater ký số ECDSA P-256.\",\"mandatory\":false,\"signedAtMs\":1798545482685}",
+  "signature": "MEYCIQDMCfIW9MO6JynhoE7MD2rWDYutjsNtQgI5z8zOycB0RAIhAKVMYA18rWvy9M4d4Apb1a7T6tqF/y45atvsnOx/Vbym"
+}
