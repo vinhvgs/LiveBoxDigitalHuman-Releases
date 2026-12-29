@@ -1,9 +1,14 @@
 {
-  "version": "1.2.0",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/download/v1.2.0/LiveBoxDigitalHuman-Setup-v1.2.0.exe",
-  "sha256": "b523217320b7b0953f62a2395e972cc2169e39669555d14cc30e3ef430e8714e",
-  "releaseNotes": "LiveBox Digital Human Studio v1.2.0 (Giao Diện Fragma-UI Nổi Khối, Vát Góc & Icon SVG Vector):\n- Lột xác hoàn toàn giao diện bằng engine QPainter custom (studio/fragma_ui.py) lấy cảm hứng từ Fragma-UI: thẻ card nổi khối 3D có vết cắt góc vát phát sáng (Vàng Gold & Xanh Lam Sapphire), đường cong mềm + viền sáng cạnh trên + ánh sáng nền đa hướng Obsidian.\n- Thay thế toàn bộ emoji thô bằng bộ 28 icon SVG vector Lucide-style sắc nét ở mọi độ phân giải.\n- Bổ sung thanh chuyển tab trượt mượt (FragmaSlidingTabs), công tắc viên nang animated (FragmaToggle), 3 thẻ chọn chế độ âm thanh nổi khối, đồng hồ VU 24 vạch Gold–Sapphire và màn hình Monitor 9:16 có dấu ngắm viewfinder.\n- Tối ưu bố cục Tab 1 giúp toàn bộ 4 khu vực chính (Nhân vật, Âm thanh, LAN /stage và nút BẬT SÂN KHẤU REAL-TIME) hiển thị trọn vẹn không cần cuộn.",
+  "version": "1.3.0",
+  "download_url": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/download/v1.3.0/LiveBoxDigitalHuman-Setup-v1.3.0.exe",
+  "sha256": "80acbb27708f5ed7092d877bed6fc12d83d67a67001b7ef0ed06d556c80f1372",
+  "size_bytes": 137394052,
   "mandatory": false,
-  "payload": "{\"version\":\"1.2.0\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/download/v1.2.0/LiveBoxDigitalHuman-Setup-v1.2.0.exe\",\"sha256\":\"b523217320b7b0953f62a2395e972cc2169e39669555d14cc30e3ef430e8714e\",\"releaseNotes\":\"LiveBox Digital Human Studio v1.2.0 (Giao Diện Fragma-UI Nổi Khối, Vát Góc & Icon SVG Vector):\\n- Lột xác hoàn toàn giao diện bằng engine QPainter custom (studio/fragma_ui.py) lấy cảm hứng từ Fragma-UI: thẻ card nổi khối 3D có vết cắt góc vát phát sáng (Vàng Gold & Xanh Lam Sapphire), đường cong mềm + viền sáng cạnh trên + ánh sáng nền đa hướng Obsidian.\\n- Thay thế toàn bộ emoji thô bằng bộ 28 icon SVG vector Lucide-style sắc nét ở mọi độ phân giải.\\n- Bổ sung thanh chuyển tab trượt mượt (FragmaSlidingTabs), công tắc viên nang animated (FragmaToggle), 3 thẻ chọn chế độ âm thanh nổi khối, đồng hồ VU 24 vạch Gold–Sapphire và màn hình Monitor 9:16 có dấu ngắm viewfinder.\\n- Tối ưu bố cục Tab 1 giúp toàn bộ 4 khu vực chính (Nhân vật, Âm thanh, LAN /stage và nút BẬT SÂN KHẤU REAL-TIME) hiển thị trọn vẹn không cần cuộn.\",\"mandatory\":false,\"signedAtMs\":1798549963141}",
-  "signature": "MEUCIFVPGJDv8Bmi+5riGF/WahcncDtaLurbNk8YDnh2yS0WAiEAsVrMw11enk2xVwQd461CShFOKNj3nuBk9VoJS9wcNq0="
+  "released_at": 1798552778,
+  "runtime_id": "cu118-torch201-v1",
+  "runtime_url": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/download/runtime-cu118-v1/LiveBox-GPU-Runtime-cu118-v1.zip",
+  "runtime_sha256": "a355f9d146bae50e8d6ea723b36b71c085e877381e940bcf023b0554610f7e18",
+  "release_notes": "Nâng cấp toàn diện hệ thống Bản quyền (Web Admin dh.vinhmkt.net, giao diện chi tiết bản quyền, Đồng bộ ngay, thông báo Admin, x-device-token & Anti-Tamper) đạt chuẩn LiveBoxManager.",
+  "signed_payload": "{\"download_url\":\"https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/download/v1.3.0/LiveBoxDigitalHuman-Setup-v1.3.0.exe\",\"mandatory\":false,\"release_notes\":\"Nâng cấp toàn diện hệ thống Bản quyền (Web Admin dh.vinhmkt.net, giao diện chi tiết bản quyền, Đồng bộ ngay, thông báo Admin, x-device-token & Anti-Tamper) đạt chuẩn LiveBoxManager.\",\"released_at\":1798552778,\"runtime_id\":\"cu118-torch201-v1\",\"runtime_sha256\":\"a355f9d146bae50e8d6ea723b36b71c085e877381e940bcf023b0554610f7e18\",\"runtime_url\":\"https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/download/runtime-cu118-v1/LiveBox-GPU-Runtime-cu118-v1.zip\",\"sha256\":\"80acbb27708f5ed7092d877bed6fc12d83d67a67001b7ef0ed06d556c80f1372\",\"size_bytes\":137394052,\"version\":\"1.3.0\"}",
+  "signature": "MEUCIEtfB2QiDgVwe7ybwboiuBzDZ0pry+U/zSxHlooEKm5kAiEAhuDpg4OpgxrvwcgmXyDRu0dVydnWPJenf/TBu/fkZsY="
 }
