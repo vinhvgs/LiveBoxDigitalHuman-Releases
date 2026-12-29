@@ -1,9 +1,9 @@
 {
-  "version": "1.3.1",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/download/v1.3.1/LiveBoxDigitalHuman-Setup-v1.3.1.exe",
-  "sha256": "1d974237656d6060b4682a223079c66a864ac5489f16a0369b5c290295a25a93",
-  "releaseNotes": "Sửa triệt để lỗi chữ mờ nền trắng trên toàn bộ hộp thoại thông báo (QMessageBox/QProgressDialog/Tooltip/Menu) — đồng bộ nền tối Obsidian & nút Vàng Gold rõ nét.",
+  "version": "1.3.2",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/download/v1.3.2/LiveBoxDigitalHuman-Setup-v1.3.2.exe",
+  "sha256": "30fa975bdbd65e012fa5391bf957c8e5c54e4abb2abd46805529730684b31834",
+  "releaseNotes": "Sửa Web LAN /stage hiển thị đầy đủ không cắt khung & phát mượt 25 FPS hết giật lag; nâng cấp chọn khung nghỉ khép miệng PFLD 110 điểm cho nhân vật mới.",
   "mandatory": false,
-  "payload": "{\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/download/v1.3.1/LiveBoxDigitalHuman-Setup-v1.3.1.exe\",\"mandatory\":false,\"releaseNotes\":\"Sửa triệt để lỗi chữ mờ nền trắng trên toàn bộ hộp thoại thông báo (QMessageBox/QProgressDialog/Tooltip/Menu) — đồng bộ nền tối Obsidian & nút Vàng Gold rõ nét.\",\"releasedAt\":1798556261,\"runtimeId\":\"cu118-torch201-v1\",\"runtimeSha256\":\"a355f9d146bae50e8d6ea723b36b71c085e877381e940bcf023b0554610f7e18\",\"runtimeUrl\":\"https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/download/runtime-cu118-v1/LiveBox-GPU-Runtime-cu118-v1.zip\",\"sha256\":\"1d974237656d6060b4682a223079c66a864ac5489f16a0369b5c290295a25a93\",\"sizeBytes\":137396301,\"version\":\"1.3.1\"}",
-  "signature": "MEUCIA9a70AEy2AkUyaAPdWUwHsXfwq36OmmgP0++py6tXJ5AiEApPIojIALGRTti5j4jH627vqClVx4COstdz2DE/IU0I4="
+  "payload": "{\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/download/v1.3.2/LiveBoxDigitalHuman-Setup-v1.3.2.exe\",\"mandatory\":false,\"releaseNotes\":\"Sửa Web LAN /stage hiển thị đầy đủ không cắt khung & phát mượt 25 FPS hết giật lag; nâng cấp chọn khung nghỉ khép miệng PFLD 110 điểm cho nhân vật mới.\",\"releasedAt\":1798556638,\"runtimeId\":\"cu118-torch201-v1\",\"runtimeSha256\":\"a355f9d146bae50e8d6ea723b36b71c085e877381e940bcf023b0554610f7e18\",\"runtimeUrl\":\"https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/download/runtime-cu118-v1/LiveBox-GPU-Runtime-cu118-v1.zip\",\"sha256\":\"30fa975bdbd65e012fa5391bf957c8e5c54e4abb2abd46805529730684b31834\",\"sizeBytes\":137394550,\"version\":\"1.3.2\"}",
+  "signature": "MEQCIAzlAIoStrxKUP8VJ8pV8MXSH2T272ACPKIK1wctE+kLAiB1HLKNqaOZ2RdpFpxVPXHS6ylvBA04GVS+bqGWi4L0Ig=="
 }
