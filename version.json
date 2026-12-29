@@ -1,14 +1,14 @@
 {
-  "version": "1.3.0",
-  "download_url": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/download/v1.3.0/LiveBoxDigitalHuman-Setup-v1.3.0.exe",
-  "sha256": "80acbb27708f5ed7092d877bed6fc12d83d67a67001b7ef0ed06d556c80f1372",
-  "size_bytes": 137394052,
+  "version": "1.3.1",
+  "download_url": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/download/v1.3.1/LiveBoxDigitalHuman-Setup-v1.3.1.exe",
+  "sha256": "1d974237656d6060b4682a223079c66a864ac5489f16a0369b5c290295a25a93",
+  "size_bytes": 137396301,
   "mandatory": false,
-  "released_at": 1798552778,
+  "released_at": 1798555555,
   "runtime_id": "cu118-torch201-v1",
   "runtime_url": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/download/runtime-cu118-v1/LiveBox-GPU-Runtime-cu118-v1.zip",
   "runtime_sha256": "a355f9d146bae50e8d6ea723b36b71c085e877381e940bcf023b0554610f7e18",
-  "release_notes": "Nâng cấp toàn diện hệ thống Bản quyền (Web Admin dh.vinhmkt.net, giao diện chi tiết bản quyền, Đồng bộ ngay, thông báo Admin, x-device-token & Anti-Tamper) đạt chuẩn LiveBoxManager.",
-  "signed_payload": "{\"download_url\":\"https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/download/v1.3.0/LiveBoxDigitalHuman-Setup-v1.3.0.exe\",\"mandatory\":false,\"release_notes\":\"Nâng cấp toàn diện hệ thống Bản quyền (Web Admin dh.vinhmkt.net, giao diện chi tiết bản quyền, Đồng bộ ngay, thông báo Admin, x-device-token & Anti-Tamper) đạt chuẩn LiveBoxManager.\",\"released_at\":1798552778,\"runtime_id\":\"cu118-torch201-v1\",\"runtime_sha256\":\"a355f9d146bae50e8d6ea723b36b71c085e877381e940bcf023b0554610f7e18\",\"runtime_url\":\"https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/download/runtime-cu118-v1/LiveBox-GPU-Runtime-cu118-v1.zip\",\"sha256\":\"80acbb27708f5ed7092d877bed6fc12d83d67a67001b7ef0ed06d556c80f1372\",\"size_bytes\":137394052,\"version\":\"1.3.0\"}",
-  "signature": "MEUCIEtfB2QiDgVwe7ybwboiuBzDZ0pry+U/zSxHlooEKm5kAiEAhuDpg4OpgxrvwcgmXyDRu0dVydnWPJenf/TBu/fkZsY="
+  "release_notes": "Sửa triệt để lỗi chữ mờ nền trắng trên tất cả hộp thoại thông báo (QMessageBox/QProgressDialog/Tooltip/Menu) — đồng bộ nền tối Obsidian & nút Vàng Gold rõ nét.",
+  "signed_payload": "{\"download_url\":\"https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/download/v1.3.1/LiveBoxDigitalHuman-Setup-v1.3.1.exe\",\"mandatory\":false,\"release_notes\":\"Sửa triệt để lỗi chữ mờ nền trắng trên tất cả hộp thoại thông báo (QMessageBox/QProgressDialog/Tooltip/Menu) — đồng bộ nền tối Obsidian & nút Vàng Gold rõ nét.\",\"released_at\":1798555555,\"runtime_id\":\"cu118-torch201-v1\",\"runtime_sha256\":\"a355f9d146bae50e8d6ea723b36b71c085e877381e940bcf023b0554610f7e18\",\"runtime_url\":\"https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/download/runtime-cu118-v1/LiveBox-GPU-Runtime-cu118-v1.zip\",\"sha256\":\"1d974237656d6060b4682a223079c66a864ac5489f16a0369b5c290295a25a93\",\"size_bytes\":137396301,\"version\":\"1.3.1\"}",
+  "signature": "MEQCIEBbAP0sAv8U7B8/qGD0gUi4O7Iko6D7GKT9cotmU0VTAiAiFeDJBO5S+WtdyoENAVHVwmiyqyTbUDyhrmFhx8zEWg=="
 }
